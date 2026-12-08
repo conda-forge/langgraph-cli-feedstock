@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.44"
+  version: "0.5.0"
 
 package:
   name: langgraph-cli
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/langgraph-cli/langgraph_cli-${{ version }}.tar.gz
-  sha256: 79b9708da0d0b2c64efc3f434720db67a844b9788fa6b02faf508232f3d8f644
+  sha256: 5d68543a3c473b0709b5ed818c31b1481386e2c4bfc7f176b84adbf7878898cc
 
 build:
   number: 0
